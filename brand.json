@@ -1,0 +1,15 @@
+{
+  "standard": "BB-BRAND-001",
+  "version": "1.2.0",
+  "brand": "BAREBONES PROJECTS®",
+  "tagline": "CULTURE BY CONCEPT",
+  "copyright": "© 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.",
+  "accent": "#DFFE00",
+  "background": "#090909",
+  "footer": {
+    "width": 1200,
+    "height": 240,
+    "animation_ms": 4800,
+    "social_config": "social-links.json"
+  }
+}

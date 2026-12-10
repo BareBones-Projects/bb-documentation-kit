@@ -1,0 +1,263 @@
+{
+  "width": 1200,
+  "height": 400,
+  "accent": "#DFFE00",
+  "banners": [
+    {
+      "file": "assets/banners/README.gif",
+      "bytes": 188279,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "685fc571f6b0dd534b0e8e1773f2be10becf5a83a04c7a68a2ceb27b8995967c",
+      "static_file": "assets/banners/static/README.png",
+      "static_sha256": "2e77eb0f951614b9220114f2d185428834c4e1e535a3578a43f502c9d07a8fcf"
+    },
+    {
+      "file": "assets/banners/CHANGELOG.gif",
+      "bytes": 188882,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "d05b36e0a07181c591a03a94518ec6a697bb34aa4ebdf80fbecba02027ab04b8",
+      "static_file": "assets/banners/static/CHANGELOG.png",
+      "static_sha256": "ba770fc3998f78bf0574a29449985fbdeeaa366aafeab651a5006b3676a60c5b"
+    },
+    {
+      "file": "assets/banners/COLORS.gif",
+      "bytes": 189155,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "66bd06ebbb9e3daefe998dc507e4719c880b0fb6755d85bb647cb0ce0b5df1e9",
+      "static_file": "assets/banners/static/COLORS.png",
+      "static_sha256": "1dd1b8d9e1504b8fa328af2c60de9ebc3883fbc7fcb628cc6a2964526613349e"
+    },
+    {
+      "file": "assets/banners/FUNDRAISING.gif",
+      "bytes": 188875,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "c04095acc0b02330dea6f036c61e1bc230ff5d9f1c8cb1b4787bd14379ccb096",
+      "static_file": "assets/banners/static/FUNDRAISING.png",
+      "static_sha256": "46d273d2d7b36cbe6e46de144202c8a6eb45029ac53738dd16a6085cb50d478e"
+    },
+    {
+      "file": "assets/banners/POLICY.gif",
+      "bytes": 188782,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "75508e66e5311f3df1c7619f91eca68ea86fc77fb38858d6b50fa9f0b97b9177",
+      "static_file": "assets/banners/static/POLICY.png",
+      "static_sha256": "2150584e06fdda6bd5c359e1c2ebef87247fb4021568646d3d61b2154d9ace97"
+    },
+    {
+      "file": "assets/banners/INSTALLATION.gif",
+      "bytes": 188262,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "90231e2e78356e2a5a362161ffb99209703063a3afda2e802cafbcb000f69ee6",
+      "static_file": "assets/banners/static/INSTALLATION.png",
+      "static_sha256": "a36d326d2369a2081d6436064abf1e2ac5b2575578b63efb26fd25bea8197c7a"
+    },
+    {
+      "file": "assets/banners/RELEASE.gif",
+      "bytes": 187857,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "e2bb3cfd861866a43ed6697efbd059357026b6b4582ff83ec761cfff06946ae8",
+      "static_file": "assets/banners/static/RELEASE.png",
+      "static_sha256": "70f08eb5f0bd98a32befb700845ab96a16cc183c256de2304371d483dfaac4af"
+    },
+    {
+      "file": "assets/banners/LICENSE.gif",
+      "bytes": 188425,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "3fd32937b26c6e15a301408479f3704c3ed4c0a92ef1bb3a55a9fb184dd79f1b",
+      "static_file": "assets/banners/static/LICENSE.png",
+      "static_sha256": "24ec2287c04d252f6eb29f7d79769370038293c9a4a76be6078c3ed1964a63a8"
+    },
+    {
+      "file": "assets/banners/CONTRIBUTING.gif",
+      "bytes": 188739,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "e51ab4d359a6eb39101947b32784f1168a339084bfdc2482e5b7580fea333b20",
+      "static_file": "assets/banners/static/CONTRIBUTING.png",
+      "static_sha256": "935a94093a0ab91535f1afb9c82500cb951b8656249271140ac87e4366a1ae14"
+    },
+    {
+      "file": "assets/banners/SECURITY.gif",
+      "bytes": 188806,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "ef62ef077b9de3e897c9b77055838aa17831cfe719519e739f5954d6c27e78e8",
+      "static_file": "assets/banners/static/SECURITY.png",
+      "static_sha256": "e1e90098531e211d2acc4c38574b362a28796bae0e9a28dc8920ad120f6cb2e0"
+    },
+    {
+      "file": "assets/banners/CODE_OF_CONDUCT.gif",
+      "bytes": 189706,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "5c130e9e1a06b377239b66d67033fef90ba57f34495cfab37a9ffc010aac56de",
+      "static_file": "assets/banners/static/CODE_OF_CONDUCT.png",
+      "static_sha256": "7e6715c94eebaa6ec214c6b60db984df2e6952ade6e7902edfced13cb7d33ee2"
+    },
+    {
+      "file": "assets/banners/ROADMAP.gif",
+      "bytes": 188815,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "46fec9622d472bc4fd22576ba8d515bcc2ff9ad0f635b8fa6dcbd91b159308e0",
+      "static_file": "assets/banners/static/ROADMAP.png",
+      "static_sha256": "7ba4f3407a2138217a1fec860245349df88cb1494178291ba5de5e4c43c253aa"
+    },
+    {
+      "file": "assets/banners/SUPPORT.gif",
+      "bytes": 188743,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "51f797b81f38f87c01d2bcc0ee6811d3ebc188490dcd852cfe08a85b7f88f9c9",
+      "static_file": "assets/banners/static/SUPPORT.png",
+      "static_sha256": "dd3a35dcf64fc4f3074cc9a1276ec302be65dcb5e5da812a3fd02a3c8cc1c250"
+    },
+    {
+      "file": "assets/banners/API.gif",
+      "bytes": 188381,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "327bf8d8a8125f1aa3c836f4145a54b85f8808a71aa76d6b531e472313a83a5d",
+      "static_file": "assets/banners/static/API.png",
+      "static_sha256": "af13e23e864ba09fcfdc69b74da17d749bdc7e775c2ee243035ab9d9de6c7328"
+    },
+    {
+      "file": "assets/banners/ARCHITECTURE.gif",
+      "bytes": 187777,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "ee259246223913692132bdca44f5e1b6763240bc49004466be1644f0eb49adb1",
+      "static_file": "assets/banners/static/ARCHITECTURE.png",
+      "static_sha256": "4cffa3e5a6122f4dad420dba46735c5961cb5b27f6b964e4e75bc75834d32234"
+    },
+    {
+      "file": "assets/banners/FAQ.gif",
+      "bytes": 188679,
+      "frames": 24,
+      "loop_ms": 4800,
+      "sha256": "65aa71d0012bddccdf30aca0a2d8b37128d4d73e60831a8929638b84963cedcb",
+      "static_file": "assets/banners/static/FAQ.png",
+      "static_sha256": "9d77b209865a3f57c934d7263b275acd59156dda752aff3c4cba81712d830cc5"
+    }
+  ],
+  "version": "1.2.0",
+  "branding": {
+    "standard": "BB-BRAND-001",
+    "version": "1.1.0",
+    "brand": "BAREBONES PROJECTS\u00ae",
+    "tagline": "CULTURE BY CONCEPT",
+    "copyright": "\u00a9 2026 BareBones Projects\u00ae. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.",
+    "accent": "#DFFE00",
+    "background": "#090909"
+  },
+  "footer_assets": [
+    {
+      "file": "assets/footers/FOOTER.png",
+      "bytes": 159584,
+      "sha256": "4156a4d5a143f003b6935572eb23adc05b89c4f3843c10cc14d768d97b689992"
+    },
+    {
+      "file": "assets/footers/social/bluesky-hover.png",
+      "bytes": 1951,
+      "sha256": "e9603c9735efc602f730e1b8e0fb9a50cab5a0ffa8e515ccc7ef3fc256531f57"
+    },
+    {
+      "file": "assets/footers/social/bluesky.png",
+      "bytes": 2167,
+      "sha256": "85395d3d69009ba4a1c5a7ab3aab76923bad75c0f872ae1214d5739e6165752a"
+    },
+    {
+      "file": "assets/footers/social/developer-hover.png",
+      "bytes": 2300,
+      "sha256": "f77a3c0336ea489a05a13eecd9909e24f0523c2302061c17dd19b446b561ec4f"
+    },
+    {
+      "file": "assets/footers/social/developer.png",
+      "bytes": 2592,
+      "sha256": "c9560f452f95ae82f65c24d0ad592ce90718e90f3add55ff76215bf3df897ccc"
+    },
+    {
+      "file": "assets/footers/social/discord-hover.png",
+      "bytes": 2004,
+      "sha256": "293506530575b2a55394607843aa68b619377356b719e670d1f24b9c6a802cc7"
+    },
+    {
+      "file": "assets/footers/social/discord.png",
+      "bytes": 2227,
+      "sha256": "c25593b17cd3dc1ecd2bf157389981031c3346c0abf71106ac83bbcacd4424e7"
+    },
+    {
+      "file": "assets/footers/social/github-hover.png",
+      "bytes": 1917,
+      "sha256": "43b958b6c9abbf9948a947e6b22d06a232552d1fde317bd1e6842f81e4374d56"
+    },
+    {
+      "file": "assets/footers/social/github.png",
+      "bytes": 2153,
+      "sha256": "2ab8213677cf906377fd9c266d17ea71f20b152dec83eb55e176a4866e8bc1cb"
+    },
+    {
+      "file": "assets/footers/social/instagram-hover.png",
+      "bytes": 2382,
+      "sha256": "8edac1ab6b5356d3181d1b34fe765927b62461baadd615645dc21af3112d1a9e"
+    },
+    {
+      "file": "assets/footers/social/instagram.png",
+      "bytes": 2680,
+      "sha256": "debc7ee0cc9ac634680fd286de344eea4ab3435e586fda2c5ec7805c3c69b5e7"
+    },
+    {
+      "file": "assets/footers/social/linkedin-hover.png",
+      "bytes": 1666,
+      "sha256": "4bd66d03317a51768a32cbeda4553a0c8ff0293e2727933df62bb2bb9573e463"
+    },
+    {
+      "file": "assets/footers/social/linkedin.png",
+      "bytes": 1826,
+      "sha256": "0b49724a1e8f86868fa6a4328db204ef384ad9c5888dc7edc5d9a5e533ae83c8"
+    },
+    {
+      "file": "assets/footers/social/website-hover.png",
+      "bytes": 2046,
+      "sha256": "472d38694a93b2223be1f1860c58556f9e629b038ee7be764ae894bcad095591"
+    },
+    {
+      "file": "assets/footers/social/website.png",
+      "bytes": 2305,
+      "sha256": "58bf6bcd17e1a78cde8c2ec75024b8a1eb12fb367260081a086db75699bb8713"
+    },
+    {
+      "file": "assets/footers/social/x-hover.png",
+      "bytes": 2154,
+      "sha256": "1e83d5277f394ab274e521299b5c1bd0e76841d7c2575fbd31d1602b12c26a0a"
+    },
+    {
+      "file": "assets/footers/social/x.png",
+      "bytes": 2407,
+      "sha256": "f5e1f2541ac0529a7acee461c0414eb06d81788b4cfa644bde3c90680f41aab4"
+    },
+    {
+      "file": "assets/footers/social/youtube-hover.png",
+      "bytes": 1855,
+      "sha256": "d659e31d0882cf747355094b9c377df6ba708d629fb6da71b3e3d512fc8a0ed5"
+    },
+    {
+      "file": "assets/footers/social/youtube.png",
+      "bytes": 2080,
+      "sha256": "96798d7a5af159d77ef54ec13c67f1c492829c839782ec884da77c0e49c3d788"
+    },
+    {
+      "file": "assets/footers/FOOTER.gif",
+      "bytes": 95021,
+      "sha256": "6ed667ad339a551a0d95de1fc380052c6a7f19ed94adb03be164660f848121aa"
+    }
+  ]
+}

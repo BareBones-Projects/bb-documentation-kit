@@ -1,0 +1,14 @@
+{
+  "links": [
+    {"id":"github","label":"GITHUB","url":"https://github.com/BareBones-Projects"},
+    {"id":"developer","label":"DEVELOPER","url":"https://github.com/jus7inbones"},
+    {"id":"website","label":"WEBSITE","url":null},
+    {"id":"instagram","label":"INSTAGRAM","url":null},
+    {"id":"x","label":"X / TWITTER","url":null},
+    {"id":"youtube","label":"YOUTUBE","url":null},
+    {"id":"discord","label":"DISCORD","url":null},
+    {"id":"linkedin","label":"LINKEDIN","url":null},
+    {"id":"bluesky","label":"BLUESKY","url":null}
+  ],
+  "legal":"https://github.com/BareBones-Projects/legal-page"
+}

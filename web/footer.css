@@ -1,0 +1,14 @@
+/* BAREBONES PROJECTS® | CULTURE BY CONCEPT
+© 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners. */
+.bb-footer{--bb-accent:#DFFE00;max-width:1200px;margin:2rem auto;color:#e7e7e7;background:#090909;border:1px solid #303030;border-radius:16px;padding:12px;font-family:ui-monospace,monospace;box-sizing:border-box;text-align:center}
+.bb-footer picture,.bb-footer picture img{display:block;width:100%;height:auto;border-radius:10px}
+.bb-footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:16px 8px 10px}
+.bb-footer nav a{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;color:#ddd;background:#141414;border:1px solid #3b3b3b;border-radius:7px;padding:12px 18px;font-size:12px;letter-spacing:.1em;transition:transform .22s ease,color .22s ease,background .22s ease,box-shadow .22s ease,border-color .22s ease}
+.bb-footer nav a .bb-glyph{color:var(--bb-accent);transition:transform .22s ease}
+.bb-footer nav a:hover,.bb-footer nav a:focus-visible{transform:translateY(-3px);color:var(--bb-accent);border-color:var(--bb-accent);background:#202500;box-shadow:0 0 14px #dffe0030}
+.bb-footer nav a:hover .bb-glyph,.bb-footer nav a:focus-visible .bb-glyph{transform:translateY(-2px)}
+.bb-footer a:focus-visible{outline:2px solid var(--bb-accent);outline-offset:4px}
+.bb-footer .bb-legal{color:#c2c2c2;font-size:12px;text-underline-offset:4px;display:inline-block;margin:0 0 10px}
+.bb-footer .bb-legal:hover{color:var(--bb-accent)}
+.bb-footer small{display:block;max-width:850px;line-height:1.6;color:#a8a8a8;font-size:11px;margin:0 auto 8px;padding:0 12px}
+@media(prefers-reduced-motion:reduce){.bb-footer nav a,.bb-footer nav a .bb-glyph{transition:none!important;transform:none!important}}
