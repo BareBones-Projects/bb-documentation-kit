@@ -1,4 +1,5 @@
 BAREBONES PROJECTS® | CULTURE BY CONCEPT
+
 AGENTS.md
 BRAND-RULES.md
 BareBones-Banner-Collection-v1.1.png
@@ -7,10 +8,11 @@ FOOTER-STATIC.md
 FOOTER-USAGE.md
 FOOTER.md
 MEDIA-API-PROPOSAL.md
+README.md
+SHOWCASE-VERIFICATION.md
+SHOWCASE.html
 USAGE.md
 VERIFICATION.md
-assets/
-assets/banners/
 assets/banners/API.gif
 assets/banners/ARCHITECTURE.gif
 assets/banners/CHANGELOG.gif
@@ -27,7 +29,6 @@ assets/banners/RELEASE.gif
 assets/banners/ROADMAP.gif
 assets/banners/SECURITY.gif
 assets/banners/SUPPORT.gif
-assets/banners/static/
 assets/banners/static/API.png
 assets/banners/static/ARCHITECTURE.png
 assets/banners/static/CHANGELOG.png
@@ -44,10 +45,8 @@ assets/banners/static/RELEASE.png
 assets/banners/static/ROADMAP.png
 assets/banners/static/SECURITY.png
 assets/banners/static/SUPPORT.png
-assets/footers/
 assets/footers/FOOTER.gif
 assets/footers/FOOTER.png
-assets/footers/social/
 assets/footers/social/bluesky-hover.png
 assets/footers/social/bluesky.png
 assets/footers/social/developer-hover.png
@@ -71,10 +70,7 @@ folder-structure.txt
 generate.py
 generate_footer.py
 manifest.json
-skills/
-skills/barebones-brand-standard/
 skills/barebones-brand-standard/SKILL.md
-snippets/
 snippets/API.md
 snippets/ARCHITECTURE.md
 snippets/CHANGELOG.md
@@ -92,13 +88,11 @@ snippets/ROADMAP.md
 snippets/SECURITY.md
 snippets/SUPPORT.md
 social-links.json
-source/
 source/mountains.jpg
-tests/
 tests/test_footer.py
-web/
 web/footer-demo.html
 web/footer.css
 web/footer.html
 web/hover-preview.png
+
 © 2026 BareBones Projects®. All rights reserved. Client logos, brand marks, and featured project deliverables remain the property of their respective owners.

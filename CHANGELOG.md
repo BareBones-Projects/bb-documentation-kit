@@ -3,6 +3,11 @@
 
 # Changelog
 
+## v1.2.1 — 2026-12-10
+
+- Added a complete product-showcase README with all 16 animated headers, static alternatives, both footer variants, 18 social states, integration guides and BareMedia roadmap.
+- Existing asset kit v1.2.0 retained without image or generator changes.
+
 ## v1.2.0
 
 - Universal animated footer, static alternative, social tile pack, 16 complete templates and accessible website hover demo.
